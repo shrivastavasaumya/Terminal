@@ -1,0 +1,98 @@
+A. Basic Commands (frequently used commands) : 
+Command	                Description
+01. ls                  list item (it will show everything inside of folder)
+02. cd ..	              Go up one directory level (current directory)
+03. cd folder_name      it will go into the next folder
+04. cd ~	              Go to home directory
+05. pwd                 present working directory (it shows directory/folder in which we are rn)
+06. ls -a               it shows hidden files (if it contains .git then this folder has access of git)
+07. mkdir folder_name   make new directory in project
+08. touch <filename>    Create new empty file
+09. code <filename>     Code in the file in editor
+10. open .              to open current folder from terminal
+11. code .              to open folder in s code
+12. ls -la	            List all files including hidden, in long format
+13. rm <file>	          Delete a file
+14. rm -r <directory>	  Delete a directory and its contents    **** rm -rf <directory> HERE 'r' = recursive delete and 'f' = forced delete both are individual flags
+15. cp <src> <dest>	    Copy files or directories
+16. mv <src> <dest>	    Move or rename files or directories
+17. Ctrl + C	          Cancel running command
+18. cmd + K	/ clear       Clear Terminal screen
+19. ↑ / ↓	              Scroll through command history
+20. Tab	                Autocomplete command or file name
+
+B. File and Directory Management : 
+Command	            Description
+ls	                List files in current directory
+ls -la	            List all files including hidden, in long format
+cd <directory>	    Change directory
+cd ..	              Go up one directory level (back button)
+cd ~	              Go to home directory
+pwd	                how current directory (print working directory)
+mkdir <dirname>	    Create new directory / folders
+touch <filename>    Create new empty file (example - touch hola.py )
+rm <file>	          Delete a file
+rm -r <directory>	  Delete a directory and its contents
+cp <src> <dest>	    Copy files or directories from source to destination
+mv <src> <dest>	    Move or rename files or directories from source to destination
+
+C. System & Process Management : 
+Command	            Description
+top	                View running processes
+ps aux	            Detailed list of running processes
+kill <PID>	        Kill a process by PID
+sudo <command>	    Run command with superuser privileges
+shutdown -h now	    Shut down the Mac immediately
+reboot	            Restart the Mac
+
+D. Networking : 
+Command	                        Description
+ping <host>	                    Ping a domain or IP
+ifconfig	                      Show network interface details
+netstat -an	                    Show network connections
+curl <url>	                    Fetch a URL
+scp <file> user@host:/path	    Secure copy to remote host
+ssh user@host	                  SSH into remote server
+
+E. Searching & Finding : 
+Command	                        Description
+find . -name "<filename>"	      Search for files
+grep "<text>" <file>	          Search text in files
+grep -r "<text>" <directory>	  Recursively search text
+
+F. Disk & Permissions : 
+Command	                        Description
+df -h	                          Show disk usage
+du -sh *	                      Show size of files/directories
+chmod <mode> <file>	            Change file permissions
+chown <user>:<group> <file>	    Change ownership
+
+G. Package & Software Management : 
+(macOS doesn't use apt/yum by default, but you can use Homebrew)
+Command	                                                                                            Description
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"	    Install Homebrew
+brew install <package>	                                                                            Install a package
+brew update	                                                                                        Update Homebrew
+brew upgrade	                                                                                      Upgrade installed packages
+
+H. Shortcuts : 
+Command	    Description
+Cmd + C	    Cancel running command
+Cmd + L	    Clear Terminal screen
+↑ / ↓	      Scroll through command history
+Tab	        Autocomplete command or file name
+
+
+* path which starts with a slash is "absolute path" ---> works every where
+* and without slash start is "relative path" ---> working depends on current directory
+/ = root directory
+~ = home directory
+
+I. Flags :
+(characters passes with commands to modify their behaviour)
+Flags          Description
+man           If we write 'man' before any command, it gives us info about that command ('man'= manual)
+q              to quit from manual
+-a             includes directory entries whose name begin with a dot (.) [fact is mostly hidden files starts with a dot]
+-l            list in long format with additional info
+-la            provides both hidden files along with info and other files as well 

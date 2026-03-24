@@ -1,0 +1,12 @@
+                                                                        TERMINAL
+                                                          A text input and output environment 
+
+A) Command line - any interface that is used by entering textual commands (windows centric)
+B) Terminal - this is a type of command line (Mac centric)
+C) Console - a command-line interface used to work with your computer
+
+D) Shell - A program running on Terminal
+
+E) Bash - a popular shell on MAc / linux
+F) z-shell - another shell (default)
+
